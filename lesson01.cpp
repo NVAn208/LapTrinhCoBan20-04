@@ -4,7 +4,7 @@ Comment trên nhiều dòng
 */
 // Sử dụng thư viện: #include<tên>
 #include <iostream>
-//using namespace std;
+using namespace std;
 int main()
 {
     //1.Nhập/Xuất dữ liệu
@@ -17,4 +17,18 @@ int main()
     // + Số không được đặt ở đầu
     // + Phân biệt chữ hoa và chữ thường
     // + Tên biến là UNIQUE (không trùng nhau)
+    int number = 10;// Integer - Số nguyên
+    float PI = 3.14;// Float - Số thực
+    bool isStudent = true;// Boolean - Luận lý
+    char bloodType = 'A';// Character - Ký tự
+    //cout << "Nhóm máu: = " <<bloodType;
+    //3. Toán tử số học (Math Operators)
+    int a = 5, b = 3;
+    cout<< "a + b = " << a + b<<endl;
+    cout<< "\na - b = " << a - b;
+    cout<< "\na * b = " << a * b;
+    cout<< "\na / b = " << a / b;
+    cout<< "\na \% b = " << a % b;//Chia lấy phần dư
+
+    return 0;
 }
