@@ -23,4 +23,4 @@ int main()
     // B4. In kết quả 
     cout<<"TB:"<<tb;
     return 0;
-}
+}   
